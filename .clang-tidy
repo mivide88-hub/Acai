@@ -1,0 +1,15 @@
+# QUA-01 : analyse statique. Sur macOS : brew install llvm (clang-tidy n'est pas livré avec les Command Line Tools).
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  performance-*,
+  misc-unused-*,
+  modernize-use-override,
+  modernize-use-nullptr,
+  readability-container-size-empty,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape
+WarningsAsErrors: ''
+# En-têtes du projet seulement (le code généré est exclu : on corrige le générateur, pas sa sortie).
+HeaderFilterRegex: '/(platform|sim|interfaces/include)/'

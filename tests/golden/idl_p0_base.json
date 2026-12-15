@@ -1,0 +1,58 @@
+{
+  "idl_version": "0.1.0",
+  "enums": [
+    { "name": "Provenance", "repr": "u8", "doc": "MEM-03 / MON-11 : origine d'une donnée.",
+      "values": [["observed", 0], ["reported", 1], ["inferred", 2], ["imagined", 3], ["consolidated", 4]] },
+    { "name": "Qos", "repr": "u8", "doc": "PLT-05 : classe de données (garanties de livraison distinctes).",
+      "values": [["stream", 0], ["event", 1], ["state", 2], ["command", 3]] },
+    { "name": "HealthState", "repr": "u8", "doc": "PLT-09 : état de santé d'un module.",
+      "values": [["ok", 0], ["degraded", 1], ["failed", 2]] },
+    { "name": "ChangeKind", "repr": "u8", "doc": "MON-06 : type d'événement de changement du monde.",
+      "values": [["appearance", 0], ["disappearance", 1], ["displacement", 2], ["attribute_change", 3], ["relation_change", 4]] }
+  ],
+  "structs": [
+    { "name": "SchemaId", "doc": "PLT-03 : identifiant de schéma et version (SemVer).",
+      "fields": [["name", "string", "ex. acai.Observation"], ["version_major", "u16"], ["version_minor", "u16"], ["version_patch", "u16"]] },
+    { "name": "Envelope", "doc": "Enveloppe commune des messages (section 8.2). L'importance n'en fait pas partie (ATT-04).",
+      "fields": [
+        ["schema", "SchemaId"],
+        ["msg_id", "u64", "unique par source ; préfixe 32 bits = hash de la source, puis compteur"],
+        ["source", "string"],
+        ["capture_time_ns", "i64", "horloge monotone, instant de capture (PLT-01)"],
+        ["publish_time_ns", "i64", "horloge monotone, instant de publication (PLT-01)"],
+        ["frame_id", "string", "repère REP-105 : map, odom, base_link, ..."],
+        ["cause_ids", "list<u64>", "msg_id des causes (PLT-04)"],
+        ["confidence", "optional<f32>", "0 à 1, si pertinent"],
+        ["provenance", "Provenance"],
+        ["validity_ms", "u32", "péremption ; 0 = sans péremption"],
+        ["qos", "Qos"]] },
+    { "name": "ClassProb", "doc": "Classe candidate avec sa probabilité.",
+      "fields": [["label", "string"], ["probability", "f32", "0 à 1"]] },
+    { "name": "PoseWithCovariance", "doc": "Pose (m, quaternion x y z w) et covariance 6x6 ligne par ligne, ordre ROS : x y z rx ry rz.",
+      "fields": [["position_m", "array<f64,3>"], ["orientation_xyzw", "array<f64,4>"], ["covariance_6x6", "array<f64,36>"]] }
+  ],
+  "messages": [
+    { "name": "ImuSample", "version": "0.1.0", "qos": "stream", "doc": "Échantillon d'IMU, repère base_link.",
+      "fields": [["accel_mps2", "array<f64,3>", "m/s2"], ["gyro_radps", "array<f64,3>", "rad/s"]] },
+    { "name": "Observation", "version": "0.1.0", "qos": "event", "doc": "PER-04 : détection d'un objet ou d'une personne.",
+      "fields": [
+        ["track_id", "u64", "identifiant de piste"],
+        ["class_probs", "list<ClassProb>"],
+        ["pose", "PoseWithCovariance"],
+        ["source_sensors", "list<string>"],
+        ["quality", "f32", "0 à 1"]] },
+    { "name": "ChangeEvent", "version": "0.1.0", "qos": "event", "doc": "MON-06 : changement détecté dans le monde.",
+      "fields": [
+        ["kind", "ChangeKind"],
+        ["track_id", "u64"],
+        ["previous_position_m", "optional<array<f64,3>>"],
+        ["new_position_m", "optional<array<f64,3>>"]] },
+    { "name": "ModuleHealth", "version": "0.1.0", "qos": "state", "doc": "PLT-09 : santé d'un module, publiée à >= 1 Hz.",
+      "fields": [
+        ["module_name", "string"],
+        ["state", "HealthState"],
+        ["cycle_time_ns", "u64"],
+        ["queue_depth", "u32"],
+        ["dropped_count", "u64"]] }
+  ]
+}

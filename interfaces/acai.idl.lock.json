@@ -1,0 +1,477 @@
+{
+  "definitions": {
+    "ActionCancel": {
+      "fingerprint": "d4d4982bbdcc67e9",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ActionFeedback": {
+      "fingerprint": "3ece6289e2080203",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ActionKind": {
+      "fingerprint": "f53b16c0fc18cbda",
+      "kind": "enum"
+    },
+    "ActionRequest": {
+      "fingerprint": "56313cf77ed7e356",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ActionStatus": {
+      "fingerprint": "1dd580961ca24c8f",
+      "kind": "enum"
+    },
+    "ActiveConstraint": {
+      "fingerprint": "ae7d6c8cd6f52a2f",
+      "kind": "struct"
+    },
+    "AffectExplainReply": {
+      "fingerprint": "51340d579be6c05a",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AffectExplainRequest": {
+      "fingerprint": "97eaab496435016d",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AffectModulation": {
+      "fingerprint": "972e21d4dc0ec651",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AffectState": {
+      "fingerprint": "103ad8fed6463886",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AffectValue": {
+      "fingerprint": "d707eae54a813383",
+      "kind": "struct"
+    },
+    "AffectVar": {
+      "fingerprint": "a3ecac779a41e9fc",
+      "kind": "enum"
+    },
+    "AppraisalDim": {
+      "fingerprint": "598e59ac8153f247",
+      "kind": "enum"
+    },
+    "AppraisalNote": {
+      "fingerprint": "5271bfc88bd061da",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AppraisalScore": {
+      "fingerprint": "5822615a30b6250a",
+      "kind": "struct"
+    },
+    "AttentionFocus": {
+      "fingerprint": "4277ea50431f6d91",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AttentionRequest": {
+      "fingerprint": "6eabfdae5bd0a7cc",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "AudioScene": {
+      "fingerprint": "79f8fb68369cd9aa",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "BatteryState": {
+      "fingerprint": "f710970bb4e8199e",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "BudgetShare": {
+      "fingerprint": "cc5b84e0607749a4",
+      "kind": "struct"
+    },
+    "Capability": {
+      "fingerprint": "f69da54e4bad005f",
+      "kind": "struct"
+    },
+    "CapabilityState": {
+      "fingerprint": "17280e28ce5a3e6c",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "CauseRef": {
+      "fingerprint": "184f91fd56c2c44a",
+      "kind": "struct"
+    },
+    "ChangeEvent": {
+      "fingerprint": "dedb8290e741b4e3",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ChangeKind": {
+      "fingerprint": "452e200d11a6ddbb",
+      "kind": "enum"
+    },
+    "ClassProb": {
+      "fingerprint": "8b77493304d87abc",
+      "kind": "struct"
+    },
+    "CognitionHeartbeat": {
+      "fingerprint": "2ad0b71d47e49642",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "CommandAck": {
+      "fingerprint": "c63172c96c5e84bf",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "Decision": {
+      "fingerprint": "d24ac10c9efbaca2",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "DecisionKind": {
+      "fingerprint": "a87ac346a64b87d2",
+      "kind": "enum"
+    },
+    "Envelope": {
+      "fingerprint": "b62a738c3152b00d",
+      "kind": "struct"
+    },
+    "ExecMode": {
+      "fingerprint": "bb939590b2285b00",
+      "kind": "enum"
+    },
+    "ExplainKind": {
+      "fingerprint": "87dba512afe6c357",
+      "kind": "enum"
+    },
+    "ExplainReply": {
+      "fingerprint": "9e9d5c8a3cddb2bc",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ExplainRequest": {
+      "fingerprint": "d2cf8837ec9271d7",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ExpressionIntent": {
+      "fingerprint": "2ba15512cb64e449",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ExpressionTone": {
+      "fingerprint": "99de6ed98a648b6c",
+      "kind": "enum"
+    },
+    "FocusEntry": {
+      "fingerprint": "8c4a277f2d63809e",
+      "kind": "struct"
+    },
+    "GoalClass": {
+      "fingerprint": "73a126d897ac7be8",
+      "kind": "enum"
+    },
+    "GoalOrigin": {
+      "fingerprint": "961fdbe44b22c323",
+      "kind": "enum"
+    },
+    "GoalProposal": {
+      "fingerprint": "f52bf17fe70e5a14",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "GoalState": {
+      "fingerprint": "c70935752d28b4e8",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "GoalStatus": {
+      "fingerprint": "14dbf010c7dbfee4",
+      "kind": "enum"
+    },
+    "HealthState": {
+      "fingerprint": "9e2fd17caeb6fa49",
+      "kind": "enum"
+    },
+    "HumanOrder": {
+      "fingerprint": "a77a2231fa0afe6f",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "HypothesisOrigin": {
+      "fingerprint": "cb570980f7ea10cb",
+      "kind": "enum"
+    },
+    "ImaginedEntity": {
+      "fingerprint": "9868d66f70c9676e",
+      "kind": "struct"
+    },
+    "ImaginedEvent": {
+      "fingerprint": "9b568cb177af8cac",
+      "kind": "struct"
+    },
+    "ImaginedScenario": {
+      "fingerprint": "8046a02da0150176",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ImportanceNote": {
+      "fingerprint": "6cbaee32b9bb031f",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ImuSample": {
+      "fingerprint": "1ce9f8ec93da952c",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "IntrospectionItem": {
+      "fingerprint": "79443b6ddcba003e",
+      "kind": "struct"
+    },
+    "IntrospectionReply": {
+      "fingerprint": "5612d79dbf219041",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "IntrospectionRequest": {
+      "fingerprint": "3441d880e3db9a43",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "IntuitionHypothesis": {
+      "fingerprint": "9eb36ce59cebb25c",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "KnowledgeAnswer": {
+      "fingerprint": "f697d297ddfa838b",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "KnowledgeQuery": {
+      "fingerprint": "f8a456ee1aa6e7cd",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "KnowledgeStatus": {
+      "fingerprint": "095b9330a3311f11",
+      "kind": "enum"
+    },
+    "KnowledgeTopic": {
+      "fingerprint": "367d24c770cac606",
+      "kind": "enum"
+    },
+    "LoadClass": {
+      "fingerprint": "6ed85a2011af5676",
+      "kind": "enum"
+    },
+    "LocoCmdKind": {
+      "fingerprint": "e118464a0e4f8b58",
+      "kind": "enum"
+    },
+    "LocomotionCommand": {
+      "fingerprint": "ef702d6e56415517",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "MicArrayFrame": {
+      "fingerprint": "bda509daa61a6ba4",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ModeTransition": {
+      "fingerprint": "ca677ba98ab88b6b",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ModuleHealth": {
+      "fingerprint": "800ca8caf5ebfbd1",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ModuleStatus": {
+      "fingerprint": "ce297b640268ac9d",
+      "kind": "struct"
+    },
+    "Motivation": {
+      "fingerprint": "2ee3fdd10fb122db",
+      "kind": "struct"
+    },
+    "NeedBand": {
+      "fingerprint": "34ecc54253bd28f6",
+      "kind": "enum"
+    },
+    "NeedKind": {
+      "fingerprint": "c217f89e1bb4b3d0",
+      "kind": "enum"
+    },
+    "NeedSample": {
+      "fingerprint": "c8ffba9000d6a3c7",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "NeedStatus": {
+      "fingerprint": "ebf642d6353ca8cb",
+      "kind": "struct"
+    },
+    "NeedsState": {
+      "fingerprint": "d7c55d8f3d364ef7",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "Observation": {
+      "fingerprint": "ab8635cc046beeff",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "OrderKind": {
+      "fingerprint": "12abcadd3a9cc771",
+      "kind": "enum"
+    },
+    "Param": {
+      "fingerprint": "c0a032cb49e24fed",
+      "kind": "struct"
+    },
+    "PlanarPose": {
+      "fingerprint": "a6b916861a652b7e",
+      "kind": "struct"
+    },
+    "PoseWithCovariance": {
+      "fingerprint": "38b90e87ff37cf46",
+      "kind": "struct"
+    },
+    "PredictedTrack": {
+      "fingerprint": "36c08ac9e1d9b597",
+      "kind": "struct"
+    },
+    "PredictionError": {
+      "fingerprint": "fd0d2e35869c2500",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "PredictionPoint": {
+      "fingerprint": "f6e612b98c0f0d9f",
+      "kind": "struct"
+    },
+    "PredictionSet": {
+      "fingerprint": "9a339fb844186eeb",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "PredictorCalibration": {
+      "fingerprint": "db4b398e412deb9f",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "Provenance": {
+      "fingerprint": "1e0e41718c16bf12",
+      "kind": "enum"
+    },
+    "Qos": {
+      "fingerprint": "fe4c2c4a586689af",
+      "kind": "enum"
+    },
+    "ResourceReport": {
+      "fingerprint": "ad2ebb264cdbddea",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "RobotPose": {
+      "fingerprint": "4b02e4ea467b3a74",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SafetyRequest": {
+      "fingerprint": "9d972f27997a576d",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SafetyRequestKind": {
+      "fingerprint": "524db084e57c3e30",
+      "kind": "enum"
+    },
+    "SafetyState": {
+      "fingerprint": "fffe15a1c7ca50ed",
+      "kind": "enum"
+    },
+    "SafetyStatus": {
+      "fingerprint": "1a649b87f41ec8ee",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SchemaId": {
+      "fingerprint": "303d5fdaac2dd4ab",
+      "kind": "struct"
+    },
+    "ScoreComponent": {
+      "fingerprint": "e67cd0c699c84d6f",
+      "kind": "struct"
+    },
+    "ScoredOption": {
+      "fingerprint": "b532605152762718",
+      "kind": "struct"
+    },
+    "SelfState": {
+      "fingerprint": "3935bd5a0dfde581",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "ShedAction": {
+      "fingerprint": "56ad6e7bed9efb39",
+      "kind": "struct"
+    },
+    "ShedDirective": {
+      "fingerprint": "83e7893617fdb1ce",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SimHypothesis": {
+      "fingerprint": "d55ee35c92ec5d18",
+      "kind": "struct"
+    },
+    "SimKind": {
+      "fingerprint": "2b7ecb3726743da1",
+      "kind": "enum"
+    },
+    "SimOutcome": {
+      "fingerprint": "fd47f4597627b219",
+      "kind": "enum"
+    },
+    "SimulationCancel": {
+      "fingerprint": "be642007e6c4c169",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SimulationRequest": {
+      "fingerprint": "3a5bf72069267251",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SimulationStatus": {
+      "fingerprint": "0311cfad9da910ce",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SoundEvent": {
+      "fingerprint": "1517deaeeb876213",
+      "kind": "message",
+      "version": "0.1.0"
+    },
+    "SoundKind": {
+      "fingerprint": "41b4b0a9727a40d0",
+      "kind": "enum"
+    },
+    "Tick": {
+      "fingerprint": "cf5ed4b06f8a530b",
+      "kind": "message",
+      "version": "0.1.0"
+    }
+  },
+  "idl_version": "0.3.0"
+}

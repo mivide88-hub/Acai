@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    { "name": "dev", "displayName": "Développement (RelWithDebInfo)", "binaryDir": "${sourceDir}/build/dev",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo" } },
+    { "name": "ci", "displayName": "CI (avertissements = erreurs)", "binaryDir": "${sourceDir}/build/ci",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo", "ACAI_WERROR": "ON" } },
+    { "name": "asan", "displayName": "ASan + UBSan + conversions flottant vers entier", "binaryDir": "${sourceDir}/build/asan",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "ACAI_WERROR": "ON", "ACAI_SANITIZE": "address,undefined,float-cast-overflow" } },
+    { "name": "tsan", "displayName": "TSan", "binaryDir": "${sourceDir}/build/tsan",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "ACAI_WERROR": "ON", "ACAI_SANITIZE": "thread" } }
+  ],
+  "buildPresets": [
+    { "name": "dev", "configurePreset": "dev" }, { "name": "ci", "configurePreset": "ci" },
+    { "name": "asan", "configurePreset": "asan" }, { "name": "tsan", "configurePreset": "tsan" }
+  ],
+  "testPresets": [
+    { "name": "dev", "configurePreset": "dev", "output": { "outputOnFailure": true } },
+    { "name": "ci", "configurePreset": "ci", "output": { "outputOnFailure": true } },
+    { "name": "asan", "configurePreset": "asan", "output": { "outputOnFailure": true } },
+    { "name": "tsan", "configurePreset": "tsan", "output": { "outputOnFailure": true } }
+  ]
+}

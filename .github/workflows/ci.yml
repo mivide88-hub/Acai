@@ -1,0 +1,56 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux-gcc,         os: ubuntu-latest, cxx: g++ }
+          - { name: linux-clang,       os: ubuntu-latest, cxx: clang++ }
+          - { name: macos-appleclang,  os: macos-latest,  cxx: clang++ }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configurer (avertissements = erreurs)
+        run: cmake --preset ci -DCMAKE_CXX_COMPILER=${{ matrix.cxx }}
+      - name: Compiler
+        run: cmake --build --preset ci -j 4
+      - name: Tests (ctest, P0, P2 et P3)
+        run: ctest --preset ci
+
+  sanitizers:
+    name: ${{ matrix.preset }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, preset: asan }
+          - { os: ubuntu-latest, preset: tsan }
+          - { os: macos-latest,  preset: asan }
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake --preset ${{ matrix.preset }}
+      - run: cmake --build --preset ${{ matrix.preset }} -j 4
+      - run: ctest --preset ${{ matrix.preset }}
+
+  clang-tidy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang-tidy
+      - run: cmake -S . -B build/tidy -DCMAKE_CXX_COMPILER=clang++ -DACAI_CLANG_TIDY=ON -DACAI_WERROR=ON
+      - run: cmake --build build/tidy -j 4
+
+  superviseur-p4a:
+    name: P4a superviseur A3 (Makefile)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make test rt test-tools inspect
