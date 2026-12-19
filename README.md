@@ -1,4 +1,4 @@
-# ACAI — dépôt assemblé (P0 + P2 + P3 + P4a)
+# ACAI — version logicielle en cours de développement
 
 **Version logicielle ACAI en cours de développement — ce dépôt contient du logiciel, pas un robot ni du matériel physique.**
 Architecture cognitive universelle destinée à être intégrée à des robots autonomes : perception, mémoire,
@@ -11,11 +11,9 @@ interfaces et mécanismes de sécurité sont conçus pour rester indépendants d
 leur adaptation à un autre type de robot doit néanmoins fournir ses capteurs, ses actionneurs, ses limites
 mécaniques et sa politique de sécurité.
 
-## Projet communautaire open source
+## Projet communautaire
 
-ACAI est un projet communautaire open source. Toute personne souhaitant participer est la bienvenue :
-développeurs, chercheurs, étudiants, passionnés de robotique ou simples curieux peuvent proposer une amélioration,
-signaler un problème, partager une idée ou contribuer au code, à la documentation ou aux tests.
+ACAI est un projet communautaire dont le code source est accessible. Chacun peut obtenir, étudier et modifier le logiciel, ainsi que contribuer au code, à la documentation ou aux tests, dans le cadre de la licence non commerciale. Les développeurs, chercheurs, étudiants, passionnés de robotique et simples curieux sont les bienvenus.
 
 Les contributions sont réalisées dans le respect des licences du projet et peuvent être discutées librement sur
 GitHub. Toute contribution doit conserver l'attribution de son auteur et ne donne pas à celui-ci un droit sur
@@ -28,33 +26,15 @@ production, sans remplacer la responsabilité, les arbitrages ni les validations
 
 ## Licence
 
-Le code source est publié pour l'étude, les contributions communautaires, la recherche et les usages personnels ou
-non commerciaux sous la licence [PolyForm Noncommercial 1.0.0](LICENSE.md).
+Le code source est mis à disposition de la communauté sous la licence [PolyForm Noncommercial 1.0.0](LICENSE.md). Elle permet d'obtenir, d'étudier, d'utiliser, de modifier et de partager le logiciel à des fins non commerciales. Toute utilisation commerciale, intégration dans un produit commercial ou redistribution à des fins commerciales nécessite une autorisation distincte du titulaire des droits.
 
-Un usage commercial, une intégration dans un produit commercial ou une redistribution à des fins commerciales
-nécessite une autorisation distincte du propriétaire du projet. Cette licence n'est pas une licence open source au sens
-de l'OSI, mais elle permet la transparence et la collaboration communautaire tout en protégeant contre l'exploitation
-commerciale non autorisée.
+Toute copie, fork, modification, redistribution ou nouvelle œuvre fondée sur le projet doit conserver intégralement la notice d'attribution [NOTICE.md](NOTICE.md) et le fichier [LICENSE.md](LICENSE.md). Le projet ou une partie substantielle de son code ne peut pas être présenté comme entièrement créé, possédé ou publié par une autre personne ou organisation.
 
 Ce dépôt réunit les quatre livraisons reçues séparément : **P0** (base), **P2** (installée avec son `INSTALLER.py`, qui a fusionné
 l'IDL et branché `executive/` dans CMake), **P4a** (recouvrement : aucun fichier de P0 ni de P2 n'est écrasé) et **P3** (installée avec son
 `INSTALLER.py` de recouvrement : fichiers nouveaux, quelques fichiers de P2 étendus, fragment IDL).
 **P1 n'est pas incluse** : elle est développée à part. Le README de chaque livraison d'origine est conservé dans
 [docs/livraisons/](docs/livraisons/).
-
-## Licence
-
-Le code source est publié pour l'étude, les contributions communautaires, la recherche et les usages personnels ou
-non commerciaux sous la licence [PolyForm Noncommercial 1.0.0](LICENSE.md).
-
-Un usage commercial, une intégration dans un produit commercial ou une redistribution à des fins commerciales
-nécessite une autorisation distincte du propriétaire du projet. Cette licence n'est pas une licence open source au sens
-de l'OSI, mais elle permet la transparence et la collaboration communautaire tout en protégeant contre l'exploitation
-commerciale non autorisée.
-
-Toute copie, fork ou dérivation doit conserver la notice d'origine du dépôt
-[NOTICE.md](NOTICE.md). Les copies ne peuvent pas présenter le projet comme une création entièrement indépendante
-de son auteur ou propriétaire original.
 
 ## Contributions
 
