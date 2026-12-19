@@ -1,7 +1,8 @@
 # ACAI — dépôt assemblé (P0 + P2 + P3 + P4a)
 
-Architecture cognitive universelle pour robots autonomes : perception, mémoire, décision, anticipation,
-sécurité et supervision temps réel. Réalisation du
+**Version logicielle ACAI en cours de développement — ce dépôt contient du logiciel, pas un robot ni du matériel physique.**
+Architecture cognitive universelle destinée à être intégrée à des robots autonomes : perception, mémoire,
+décision, anticipation, sécurité et supervision temps réel. Réalisation du
 [cahier des charges ACAI v1.0](docs/cahier-des-charges/Cahier_des_charges_ACAI_Architecture_cognitive.pdf)
 (21 novembre 2026, brouillon à valider).
 
